@@ -1,0 +1,17 @@
+Initial average wait: 36.39 s
+Step 10: average wait = 9.49 s
+Step 25: average wait = 9.09 s
+Step 50: average wait = 9.08 s
+
+Best green timings (North-South / East-West):
+Node (0, 0): 12s / 48s
+Node (0, 1): 43s / 17s
+Node (0, 2): 31s / 29s
+Node (1, 0): 27s / 33s
+Node (1, 1): 33s / 27s
+Node (1, 2): 39s / 21s
+Node (2, 0): 50s / 10s
+Node (2, 1): 23s / 37s
+Node (2, 2): 13s / 47s
+
+Average wait cut from 36.39 s to 9.08 s

@@ -1,0 +1,19 @@
+--- sphere (5 dimensions, 10 runs) ---
+Iteration   1: mean best fitness = 1.061e+01
+Iteration 100: mean best fitness = 8.149e-04
+Iteration 200: mean best fitness = 3.935e-04
+Iteration 300: mean best fitness = 2.617e-04
+Iteration 400: mean best fitness = 2.004e-04
+Iteration 500: mean best fitness = 1.616e-04
+Best = 5.067e-05, mean = 1.616e-04, std dev = 8.444e-05
+
+--- rastrigin (5 dimensions, 10 runs) ---
+Iteration   1: mean best fitness = 4.308e+01
+Iteration 100: mean best fitness = 3.627e+00
+Iteration 200: mean best fitness = 2.066e+00
+Iteration 300: mean best fitness = 1.655e+00
+Iteration 400: mean best fitness = 1.391e+00
+Iteration 500: mean best fitness = 8.488e-01
+Best = 1.897e-02, mean = 8.488e-01, std dev = 4.336e-01
+
+Graph saved to convergence.png

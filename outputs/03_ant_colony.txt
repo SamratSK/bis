@@ -1,0 +1,9 @@
+Iteration  1: shortest = 37.77 km
+Iteration 10: shortest = 30.39 km
+Iteration 20: shortest = 30.39 km
+Iteration 30: shortest = 30.39 km
+Iteration 40: shortest = 30.39 km
+Iteration 50: shortest = 30.39 km
+
+Best route: Depot -> F -> E -> D -> C -> B -> A -> G -> Depot
+Minimum distance: 30.39 km

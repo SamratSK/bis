@@ -1,0 +1,13 @@
+Iteration  1: loss = 0.0351, accuracy = 96.49%, C = 15.31, gamma = 0.0010
+Iteration  2: loss = 0.0292, accuracy = 97.08%, C = 33.01, gamma = 0.0010
+Iteration  3: loss = 0.0292, accuracy = 97.08%, C = 9.82, gamma = 0.0010
+Iteration  4: loss = 0.0292, accuracy = 97.08%, C = 9.82, gamma = 0.0010
+Iteration  5: loss = 0.0292, accuracy = 97.08%, C = 9.82, gamma = 0.0010
+Iteration  6: loss = 0.0292, accuracy = 97.08%, C = 7.79, gamma = 0.0011
+Iteration  7: loss = 0.0234, accuracy = 97.66%, C = 7.93, gamma = 0.0010
+Iteration  8: loss = 0.0234, accuracy = 97.66%, C = 7.42, gamma = 0.0010
+Iteration  9: loss = 0.0234, accuracy = 97.66%, C = 7.40, gamma = 0.0010
+Iteration 10: loss = 0.0234, accuracy = 97.66%, C = 7.30, gamma = 0.0010
+
+Optimal parameters: C = 7.30, gamma = 0.0010
+Validation accuracy: 97.66%

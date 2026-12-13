@@ -1,0 +1,9 @@
+Generation  1: best value = 33
+Generation 10: best value = 36
+Generation 20: best value = 38
+Generation 30: best value = 39
+Generation 40: best value = 39
+Generation 50: best value = 39
+
+Pack: laptop, camera, bottle, jacket, first aid kit, power bank
+Weight: 12/12 kg, value: 39

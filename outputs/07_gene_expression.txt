@@ -1,0 +1,13 @@
+Initial cost: 651.4
+Generation  40: cost = 440.7
+Generation  80: cost = 381.7
+Generation 120: cost = 381.7
+Generation 160: cost = 381.7
+Generation 200: cost = 381.7
+
+Vehicle 1 (load 37/40): Depot -> O17 -> O24 -> O14 -> O8 -> O12 -> O18 -> Depot
+Vehicle 2 (load 35/40): Depot -> O4 -> O21 -> O23 -> O6 -> O19 -> O2 -> O5 -> O10 -> Depot
+Vehicle 3 (load 37/40): Depot -> O13 -> O1 -> O15 -> O11 -> O7 -> O16 -> O9 -> Depot
+Vehicle 4 (load 10/40): Depot -> O20 -> O3 -> O22 -> Depot
+
+Distance = 331.9 km, fuel = 49.8 L, late orders = 0, cost = 381.7

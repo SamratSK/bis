@@ -1,0 +1,9 @@
+Iteration   1: position = (4.954, 4.495), cost = 115.374
+Iteration  20: position = (5.045, 4.483), cost = 115.350
+Iteration  40: position = (5.039, 4.457), cost = 115.348
+Iteration  60: position = (5.039, 4.457), cost = 115.348
+Iteration  80: position = (5.039, 4.457), cost = 115.348
+Iteration 100: position = (5.039, 4.457), cost = 115.348
+
+Best warehouse location: (5.04, 4.46) km
+Total daily distance: 115.35 km
